@@ -16,8 +16,8 @@ Landing page untuk toko komputer 'power Komputer' di Yogyakarta, dibuat dengan H
 
 ## Cara Menjalankan
 1. Pastikan XAMPP terinstall dan Apache running.
-2. Akses file melalui browser: `http://localhost/wer%20komputer%20yogyakarta/index.html`
-   Atau buka langsung file: `file:///C:/xampp/htdocs/wer%20komputer%20yogyakarta/index.html`
+2. Akses file melalui browser: `http://localhost/power%20komputer%20yogyakarta/index.html`
+   Atau buka langsung file: `file:///C:/xampp/htdocs/power%20komputer%20yogyakarta/index.html`
 
 ## Catatan
 - Menggunakan Tailwind CSS via CDN untuk kemudahan development.
