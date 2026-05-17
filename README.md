@@ -1,6 +1,6 @@
 # power Komputer Landing Page
 
-Landing page untuk toko komputer 'wer Komputer' di Yogyakarta, dibuat dengan HTML dan Tailwind CSS.
+Landing page untuk toko komputer 'power Komputer' di Yogyakarta, dibuat dengan HTML dan Tailwind CSS.
 
 ## Fitur
 - Header dengan navigasi bersih
